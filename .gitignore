@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Jupyter
+# .ipynb_checkpoints/
+*.ipynb
+
+# Environment variables
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Model weights / large files
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.pkl
+*.bin
+*.onnx
+
+# Images / video (uncomment if your data folder contains them)
+*.jpg
+# *.jpeg
+*.png
+*.mp4
+*.avi
+
+# Logs and outputs
+logs/
+runs/
+outputs/
+*.log
+
+# Wandb / MLflow / experiment tracking
+wandb/
+mlruns/
+.neptune/
+
+*.cache
+
+
+*.csv
+*.txt
