@@ -1,7 +1,7 @@
 # MultiSource_RAG
 
 this project is about building a smart search-and-answer assistant that reads a messy pile of real-world documents (PDFs, tables, notes), answers questions using only what it found, shows its sources, and comes with a report card proving it actually works.
-
+```
 MultiSource_RAG / 
 ├── .gitignore
 ├── .env
@@ -19,8 +19,7 @@ MultiSource_RAG /
     ├── retriever.py
     ├── generator.py
     └── main.py         (the FastAPI app that ties it all together, exposes /chat)
-
-
+```
 
 ## Phase 1: Basic RAG (single PDF source) / Done
 - Extract text from a PDF (LangChain PyPDFLoader)
